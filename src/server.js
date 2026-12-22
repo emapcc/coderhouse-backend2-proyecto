@@ -1,9 +1,10 @@
 import app from './app.js'
 import { connectDB } from './config/database.js'
+import config from './config/config.js'
 
 connectDB()
 
-const port = Number(process.env.PORT) || 8080
+const port = config.port
 
 app.listen(port, () =>
     console.log(`Servidor corriendo en el puerto ${port}`)
