@@ -1,5 +1,5 @@
 import express from 'express'
-import healthRouter from "./routes/health.router.js"
+import healthRouter from './routes/health.router.js'
 import eventsRouter from './routes/events.router.js'
 
 const app = express()
